@@ -1,0 +1,28 @@
+repos:
+  - name: Ayers Lechon System
+    url: https://github.com/Lumiknows/ayers-lechon-system
+    branch: main
+  - name: Neil Andre Portfolio
+    url: https://github.com/Lumiknows/neilandre-ptf
+    branch: main
+  - name: Social Grind
+    url: https://github.com/Lumiknows/social-grind
+    branch: main
+  - name: Phoenix Excel
+    url: https://github.com/Lumiknows/phoenixexcel
+    branch: main
+
+schedule:
+  digest:
+    hour: 10
+    minute: 0
+    timezone: Asia/Manila
+    skip_if_no_activity: true
+  weekly_scan:
+    day_of_week: mon
+    hour: 9
+    minute: 0
+    skip_unchanged_repos: true
+
+telegram:
+  allowed_user_ids: [8201643590]
